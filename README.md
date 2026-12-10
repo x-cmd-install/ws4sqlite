@@ -38,7 +38,7 @@ Total: **3,612** lines of code across **17** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 561 · **Forks**: 15 · **Open issues**: 45 · **Contributors**: 2
+- **Stars**: 560 · **Forks**: 15 · **Open issues**: 45 · **Contributors**: 2
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **3,612** lines of code across **17** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-12 | 0 | 0 | 0 | 0 | 0 | 3 |
-| 360d | 2025-12-14 | 0 | 0 | 1 | 0 | 0 | 3 |
-| last720d | 2024-12-19 | 8 | 0 | 1 | 4 | 4 | 13 |
+| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-13 | 0 | 0 | 0 | 0 | 0 | 3 |
+| 360d | 2025-12-15 | 0 | 0 | 1 | 0 | 0 | 3 |
+| last720d | 2024-12-20 | 8 | 0 | 1 | 4 | 4 | 13 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for ws4sqlite lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:59:41Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:10:29Z._
