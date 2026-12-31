@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 10720308,
       "digest": "sha256:d068af05f9af033faa3aa8f26e83bfe6af32980c33b6afcbcebe635d572fca60",
-      "download_count": 40,
+      "download_count": 41,
       "created_at": "2025-10-31T09:18:23Z",
       "updated_at": "2025-10-31T09:18:24Z",
       "browser_download_url": "https://github.com/proofrock/ws4sqlite/releases/download/v0.16.6/ws4sqlite-v0.16.6-darwin-amd64.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 10349359,
       "digest": "sha256:1a85b11ec43a6dcf9fbed9992a75008bb6d551360f945d6efcdcec64866bd2bd",
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2025-10-31T09:18:27Z",
       "updated_at": "2025-10-31T09:18:28Z",
       "browser_download_url": "https://github.com/proofrock/ws4sqlite/releases/download/v0.16.6/ws4sqlite-v0.16.6-freebsd-amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 10476973,
       "digest": "sha256:79598b879cc2fea892df2ac780a5a4a1000ec857fb03283d8909bb24a1ea89ec",
-      "download_count": 1005,
+      "download_count": 1010,
       "created_at": "2025-10-31T09:18:18Z",
       "updated_at": "2025-10-31T09:18:19Z",
       "browser_download_url": "https://github.com/proofrock/ws4sqlite/releases/download/v0.16.6/ws4sqlite-v0.16.6-linux-amd64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 10019686,
       "digest": "sha256:19410a140c71f09a2e3a8ec6e023de51053a3ba3e99665c6f8e165b7d67ea837",
-      "download_count": 18,
+      "download_count": 21,
       "created_at": "2025-10-31T09:18:19Z",
       "updated_at": "2025-10-31T09:18:20Z",
       "browser_download_url": "https://github.com/proofrock/ws4sqlite/releases/download/v0.16.6/ws4sqlite-v0.16.6-linux-arm.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 10062133,
       "digest": "sha256:8431d74801296caa72d326819fb06737a7205e1f5087e5c3f70ef4e2ef429edc",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2025-10-31T09:18:21Z",
       "updated_at": "2025-10-31T09:18:22Z",
       "browser_download_url": "https://github.com/proofrock/ws4sqlite/releases/download/v0.16.6/ws4sqlite-v0.16.6-linux-riscv64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 9940330,
       "digest": "sha256:60343319f68358080d6f086cc37c7d20752d4169cf435fec31577c120f74083f",
-      "download_count": 16,
+      "download_count": 20,
       "created_at": "2025-10-31T09:18:26Z",
       "updated_at": "2025-10-31T09:18:27Z",
       "browser_download_url": "https://github.com/proofrock/ws4sqlite/releases/download/v0.16.6/ws4sqlite-v0.16.6-win-arm64.zip"
